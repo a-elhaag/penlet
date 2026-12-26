@@ -2,6 +2,9 @@
 <glyph name="uni00DC" format="2">
   <advance width="562"/>
   <unicode hex="00DC"/>
+  <anchor x="280" y="777" name="top"/>
+  <anchor x="280" y="-129" name="bottom"/>
+  <anchor x="455" y="-82" name="ogonek"/>
   <outline>
     <contour>
       <point x="34.58727264404297" y="584.0399169921875" type="qcurve" smooth="yes"/>

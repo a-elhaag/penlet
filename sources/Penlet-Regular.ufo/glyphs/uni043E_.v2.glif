@@ -1,6 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni043E.v2" format="2">
   <advance width="521"/>
+  <anchor x="262" y="421" name="top"/>
+  <anchor x="262" y="-133" name="bottom"/>
+  <anchor x="412" y="-85" name="ogonek"/>
   <outline>
     <contour>
       <point x="257.488525390625" y="371.10052490234375" type="qcurve" smooth="yes"/>
