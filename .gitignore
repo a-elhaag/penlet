@@ -1,0 +1,4 @@
+.venv/
+instance_ufo/
+__pycache__/
+.DS_Store
