@@ -3,13 +3,13 @@
 <plist version="1.0">
   <dict>
     <key>ascender</key>
-    <integer>967</integer>
+    <integer>1010</integer>
     <key>capHeight</key>
     <integer>667</integer>
     <key>copyright</key>
     <string>Copyright 2026 The Penlet Project Authors (https://github.com/a-elhaag/penlet)</string>
     <key>descender</key>
-    <integer>-300</integer>
+    <integer>-343</integer>
     <key>familyName</key>
     <string>Penlet</string>
     <key>openTypeGaspRangeRecords</key>
@@ -33,9 +33,9 @@
       <integer>3</integer>
     </array>
     <key>openTypeHheaAscender</key>
-    <integer>967</integer>
+    <integer>1010</integer>
     <key>openTypeHheaDescender</key>
-    <integer>-300</integer>
+    <integer>-343</integer>
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameLicense</key>
@@ -49,6 +49,7 @@
       <integer>2</integer>
       <integer>3</integer>
       <integer>4</integer>
+      <integer>6</integer>
       <integer>7</integer>
     </array>
     <key>openTypeOS2Selection</key>
@@ -58,9 +59,9 @@
     <key>openTypeOS2Type</key>
     <array/>
     <key>openTypeOS2TypoAscender</key>
-    <integer>967</integer>
+    <integer>1010</integer>
     <key>openTypeOS2TypoDescender</key>
-    <integer>-300</integer>
+    <integer>-343</integer>
     <key>openTypeOS2TypoLineGap</key>
     <integer>0</integer>
     <key>openTypeOS2VendorID</key>
@@ -70,7 +71,7 @@
     <key>openTypeOS2WinAscent</key>
     <integer>790</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>300</integer>
+    <integer>353</integer>
     <key>styleName</key>
     <string>Regular</string>
     <key>unitsPerEm</key>
@@ -78,7 +79,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>0</integer>
+    <integer>100</integer>
     <key>xHeight</key>
     <integer>417</integer>
   </dict>

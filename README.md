@@ -2,7 +2,7 @@
 
 A small, tidy handwriting font for longer text: notes, captions, interfaces that should feel written by a person.
 Upright, one weight. Every letter has three drawings that take turns, so a repeated letter does not look stamped.
-It covers Latin (Google Fonts Latin Core), Cyrillic and Greek, with proportional figures and tabular figures (`tnum`).
+It covers Latin (Google Fonts Latin Core), Cyrillic, Greek and Arabic (joined letters, vowel marks and digits), with proportional figures and tabular figures (`tnum`).
 
 ![Penlet specimen](documentation/specimen.png)
 
@@ -23,6 +23,10 @@ pip install -r requirements.txt
 ```
 
 ## Changelog
+
+**29 December 2026, version 1.100**
+
+- Added Arabic: joined letters, lam-alef, vowel marks, and Arabic and Persian digits.
 
 **26 December 2026, version 1.000**
 
